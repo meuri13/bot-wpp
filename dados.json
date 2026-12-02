@@ -2073,5 +2073,52 @@
       "Abrimos a ultima caixa do probe hiper cleanser (limpeza da hemato)"
     ],
     "bruna": []
+  },
+  "2026-12-01": {
+    "planos": [
+      {
+        "texto": "Ver se Valeska lançou o glic e falc de Xane no Pet top",
+        "clinica": "valeska",
+        "paciente": "xane",
+        "sistema": "Pet top",
+        "exame": "glic e falc",
+        "obs": ""
+      },
+      {
+        "texto": "Ver se Cvet lançou Fox no Eu pet",
+        "clinica": "cvet",
+        "paciente": "fox",
+        "sistema": "Eu Pet",
+        "exame": "",
+        "obs": ""
+      },
+      {
+        "texto": "Ver se Valeska lançou Hope no Plamev",
+        "clinica": "valeska",
+        "paciente": "hope",
+        "sistema": "Plamev",
+        "exame": "",
+        "obs": ""
+      }
+    ],
+    "pendencias": [
+      {
+        "texto": "Ver com Ecopet zn sobre a bilirrubina de Baunilha",
+        "clinica": "Ecopet Zn",
+        "paciente": "baunilha",
+        "sistema": "",
+        "exame": "bili",
+        "obs": ""
+      }
+    ],
+    "buscas": [],
+    "zoogene": [],
+    "tecsa": [],
+    "labpet": [],
+    "adm": [
+      "Cia do animal vai fazer recoleta de buffy",
+      "Computador do hemograma ficou entrando em descanso e alguns hemogramas n entraram no sistema"
+    ],
+    "bruna": []
   }
 }
