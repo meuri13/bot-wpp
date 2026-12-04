@@ -2120,5 +2120,24 @@
       "Computador do hemograma ficou entrando em descanso e alguns hemogramas n entraram no sistema"
     ],
     "bruna": []
+  },
+  "2026-12-03": {
+    "planos": [
+      {
+        "texto": "Ver se Dra ana clara lançou Tunico no Pet top",
+        "clinica": "dra ana clara",
+        "paciente": "tunico",
+        "sistema": "Pet top",
+        "exame": "",
+        "obs": ""
+      }
+    ],
+    "pendencias": [],
+    "buscas": [],
+    "zoogene": [],
+    "tecsa": [],
+    "labpet": [],
+    "adm": [],
+    "bruna": []
   }
 }
