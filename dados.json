@@ -2139,5 +2139,62 @@
     "labpet": [],
     "adm": [],
     "bruna": []
+  },
+  "2026-12-05": {
+    "planos": [
+      {
+        "texto": "Ver se Ecopet aldeia lançou Chanel no Care",
+        "clinica": "Ecopet Aldeia",
+        "paciente": "chanel",
+        "sistema": "care",
+        "exame": "",
+        "obs": ""
+      },
+      {
+        "texto": "Ver se Ecopet aldeia lançou Cali no Pet love",
+        "clinica": "Ecopet Aldeia",
+        "paciente": "cali",
+        "sistema": "Pet love",
+        "exame": "",
+        "obs": ""
+      },
+      {
+        "texto": "Ver se Xodó lançou Cookie no Eu pet",
+        "clinica": "xodó",
+        "paciente": "cookie",
+        "sistema": "Eu Pet",
+        "exame": "",
+        "obs": ""
+      }
+    ],
+    "pendencias": [
+      {
+        "texto": "Ver com Seu xodó sobre trico de Luke",
+        "clinica": "seu xodó",
+        "paciente": "luke",
+        "sistema": "",
+        "exame": "trico",
+        "obs": ""
+      },
+      {
+        "texto": "Ver com cvet sobre os bioquímicos de bella (não entregaram tubo)",
+        "clinica": "cvet",
+        "paciente": "bella",
+        "sistema": "",
+        "exame": "bioqs",
+        "obs": ""
+      }
+    ],
+    "buscas": [],
+    "zoogene": [],
+    "tecsa": [],
+    "labpet": [],
+    "adm": [
+      "Tutora esqueceu o fone de ouvido na sala de coleta número final 9592",
+      "Cadastrar o painel retrovirose felina dna proviral e rna no sistema e cadastrar o exame particular de liz (tubo no a fazer aguardando codigo)",
+      "Adicionar hemograma para joca",
+      "Os motoboys tão precisando de porta lâminas com lâminas dentro"
+    ],
+    "bruna": []
   }
 }
