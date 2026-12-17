@@ -2223,5 +2223,44 @@
     "labpet": [],
     "adm": [],
     "bruna": []
+  },
+  "2026-12-15": {
+    "planos": [],
+    "pendencias": [],
+    "buscas": [],
+    "zoogene": [
+      "Mel"
+    ],
+    "tecsa": [],
+    "labpet": [],
+    "adm": [
+      "Não lembro se labpet faz ferro, amostra de mel no a fazer",
+      "Ler a citologia de branco"
+    ],
+    "bruna": []
+  },
+  "2026-12-16": {
+    "planos": [],
+    "pendencias": [
+      {
+        "texto": "Caio de Amora",
+        "clinica": "-",
+        "paciente": "amora",
+        "sistema": "",
+        "exame": "caio",
+        "obs": ""
+      }
+    ],
+    "buscas": [
+      "Camila guaraná",
+      "Polivet",
+      "Quintal pet",
+      "Acvet"
+    ],
+    "zoogene": [],
+    "tecsa": [],
+    "labpet": [],
+    "adm": [],
+    "bruna": []
   }
 }
