@@ -2290,5 +2290,49 @@
     "labpet": [],
     "adm": [],
     "bruna": []
+  },
+  "2026-12-19": {
+    "planos": [],
+    "pendencias": [],
+    "buscas": [],
+    "zoogene": [],
+    "tecsa": [],
+    "labpet": [],
+    "adm": [
+      "Acabando fita de urina"
+    ],
+    "bruna": []
+  },
+  "2026-12-21": {
+    "planos": [
+      {
+        "texto": "Ver se Ecoa lançou Chantilly no Eu pet",
+        "clinica": "ecoa",
+        "paciente": "chantilly",
+        "sistema": "Eu Pet",
+        "exame": "",
+        "obs": ""
+      },
+      {
+        "texto": "Ver se Ecoa lançou Logan no Pettop",
+        "clinica": "ecoa",
+        "paciente": "logan",
+        "sistema": "pettop",
+        "exame": "",
+        "obs": ""
+      }
+    ],
+    "pendencias": [],
+    "buscas": [
+      "Pet center"
+    ],
+    "zoogene": [],
+    "tecsa": [],
+    "labpet": [],
+    "adm": [
+      "Tamarah gentil / mascote e companhia é a mesma coisa? a dra disse que não chegou no email dela o laudo de nina de daiane, mas ta cadastrado como mascote",
+      "Urina de limão vem amanhã"
+    ],
+    "bruna": []
   }
 }
