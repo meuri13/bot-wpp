@@ -2334,5 +2334,36 @@
       "Urina de limão vem amanhã"
     ],
     "bruna": []
+  },
+  "2026-12-22": {
+    "planos": [
+      {
+        "texto": "Ver se Seu xodo lançou Perola no Pet top",
+        "clinica": "seu xodo",
+        "paciente": "perola",
+        "sistema": "Pet top",
+        "exame": "",
+        "obs": ""
+      },
+      {
+        "texto": "Ver com Dra ana clara sobre Perola",
+        "clinica": "dra ana clara",
+        "paciente": "perola",
+        "sistema": "",
+        "exame": "",
+        "obs": ""
+      }
+    ],
+    "pendencias": [],
+    "buscas": [],
+    "zoogene": [
+      "Vitoria"
+    ],
+    "tecsa": [],
+    "labpet": [],
+    "adm": [
+      "Ler o knot de zeus"
+    ],
+    "bruna": []
   }
 }
