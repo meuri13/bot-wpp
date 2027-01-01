@@ -13,3 +13,18 @@
 [21/10, 08:12] mari: pendências ({partes[0].padstart(2, '0')}/){partes[1].padstart(2, '0')}
 - ver se pet villa lançou luke no doglife
 [21/10, 08:12] mari: /r 20/10
+- Debug bugado 
+
+pendências 30/12
+({i + 1}.){p}
+
+planos
+({i + 1}.){p}
+({i + 1}.){p}
+
+adm
+({i + 1}.){p}
+
+buscas
+({i + 1}.){p}
+- Mudar observação pra obs

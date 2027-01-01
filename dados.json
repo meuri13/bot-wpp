@@ -2365,5 +2365,91 @@
       "Ler o knot de zeus"
     ],
     "bruna": []
+  },
+  "2026-12-29": {
+    "planos": [
+      {
+        "texto": "Ver se Seu xodo lançou Princesa no Plamev",
+        "clinica": "seu xodo",
+        "paciente": "princesa",
+        "sistema": "Plamev",
+        "exame": "",
+        "obs": ""
+      }
+    ],
+    "pendencias": [
+      {
+        "texto": "Ver com Seu xodó sobre gram de Café",
+        "clinica": "seu xodó",
+        "paciente": "café",
+        "sistema": "",
+        "exame": "gram",
+        "obs": ""
+      }
+    ],
+    "buscas": [
+      "Polivet",
+      "Adpets",
+      "Buturi"
+    ],
+    "zoogene": [],
+    "tecsa": [],
+    "labpet": [],
+    "adm": [
+      "Comprar gaze"
+    ],
+    "bruna": []
+  },
+  "2026-12-30": {
+    "planos": [
+      {
+        "texto": "Ver se Seu xodó lançou Paçoca no Plamev",
+        "clinica": "seu xodó",
+        "paciente": "paçoca",
+        "sistema": "Plamev",
+        "exame": "",
+        "obs": ""
+      },
+      {
+        "texto": "Ver se Seu xodó lançou Chico no Pet top (não lançou teste de giardia e albumina)",
+        "clinica": "seu xodó",
+        "paciente": "chico",
+        "sistema": "Pet top",
+        "exame": "",
+        "obs": "não lançou teste de giardia e albumina"
+      }
+    ],
+    "pendencias": [
+      {
+        "texto": "Ver com Cemevet prado sobre babesia igg (foi lançado no plano a sorologia, enviaram apenas edta, acho que queriam teste rápido, mas não sei se o eupet cobre) de Bento",
+        "clinica": "cemevet prado",
+        "paciente": "bento",
+        "sistema": "",
+        "exame": "babesia igg (foi lançado no plano a sorologia, enviaram apenas edta, acho que queriam teste rápido, mas não sei se o eupet cobre)",
+        "obs": ""
+      }
+    ],
+    "buscas": [
+      "Cemevet"
+    ],
+    "zoogene": [],
+    "tecsa": [],
+    "labpet": [],
+    "adm": [
+      "Criar cadastro de dr bernardo coimbra e mudar no cadastro de greta"
+    ],
+    "bruna": []
+  },
+  "2026-12-31": {
+    "planos": [],
+    "pendencias": [],
+    "buscas": [
+      "Dra. pet friendly"
+    ],
+    "zoogene": [],
+    "tecsa": [],
+    "labpet": [],
+    "adm": [],
+    "bruna": []
   }
 }
